@@ -63,8 +63,15 @@
 
 ### 📂 Featured projects
 
-> Projects are being added — stay tuned! ⭐
-> Meanwhile, see my portfolio at **[mohammad-nasiri.ir/portfolio](https://mohammad-nasiri.ir/portfolio/)**
+| Project | Type | Highlights | Case study |
+|---|---|---|---|
+| **Marsus Greenhouse** | Multilingual store (FA/EN/AR/RU) | Size-based pricing, pro-forma invoices, PDF catalogs | [Read →](https://mohammad-nasiri.ir/portfolio/marsus-greenhouse/) |
+| **Majoa Cafe** | Custom-coded ordering system | Online ordering, wallet & cashback, staff & accounting panel | [Read →](https://mohammad-nasiri.ir/portfolio/majoa-cafe/) |
+| **Khaneh Sabz (greenhouse.ir)** | WooCommerce store | 7-step product configurator with live pricing | [Read →](https://mohammad-nasiri.ir/portfolio/greenhouse/) |
+| **Talmezon** | Fashion e-commerce | Brand-focused shop, search, order tracking | [Read →](https://mohammad-nasiri.ir/portfolio/talmezon/) |
+| **Melopino** | Accessories gallery store | 12 categories, filters, luxury minimal UI | [Read →](https://mohammad-nasiri.ir/portfolio/melopino/) |
+
+👉 All projects: **[mohammad-nasiri.ir/portfolio](https://mohammad-nasiri.ir/portfolio/)** · Guides & articles: **[mohammad-nasiri.ir/blog](https://mohammad-nasiri.ir/blog/)**
 
 ---
 
